@@ -1,3 +1,5 @@
+![Arianna Dilling — Purdue Business Analytics Portfolio](./Arianna%20Dilling%20analytics%20portfolio%20banner.png)
+
 # Hi 👋, I'm Arianna Dilling
 
 **Business Analytics and Information Management Senior at Purdue University**
